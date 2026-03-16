@@ -12,3 +12,8 @@ def CalculateMin(list):
 
 print("Hello There!")
 print("Nice to meet you")
+tab = [1,2,3,4,5]
+print(tab)
+print(CalculateAverage(tab))
+print(CalculateMax(tab))
+print(CalculateMin(tab))
