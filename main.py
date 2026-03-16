@@ -7,7 +7,7 @@ def CalculateAverage(list):
 def CalculateMax(list):
     return max(list)
 def CalculateMin(list):
-    print("Calculated Min")
+    print("Calculated Mines")
     return min(list)
 
 
