@@ -6,7 +6,10 @@ def CalculateAverage(list):
     return sum / len(list)
 def CalculateMax(list):
     return max(list)
-def calculateMin(list):
-    print("Kiedys bedzie")
+def CalculateMin(list):
+    print("Calculated Min")
+    return min(list)
+
+
 print("Hello There")
 print("Nice to meet you")
